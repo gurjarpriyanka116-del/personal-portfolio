@@ -20,7 +20,7 @@ Designed with a clean UI, smooth animations, glassmorphism effects, colorful gra
 
 🔗 **Website**
 
-https://gurjarpriyanka116-del.github.io/portfolio-website/
+https://gurjarpriyanka116-del.github.io/personal-portfolio/
 
 ---
 
